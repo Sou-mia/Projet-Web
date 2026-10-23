@@ -9,49 +9,33 @@ body {
     position: fixed;
     top: 0;
     left: 0;
-
     width: 100vw;
     height: 100vh;
-
     overflow: hidden;
     pointer-events: none;
-
     z-index: 0;
 }
 
-/* Une fleur */
+/* Une fleur / Pétale */
 .flower {
     position: absolute;
     top: -40px;
-
-<<<<<<< HEAD
-    width: 25px;
-    height: 25px;
-=======
     width: 15px;
     height: 22px;
-
     background: #ec0606;
-
     border-radius: 50% 0 50% 50%;
-
     opacity: 0.8;
-
-    animation: fall linear infinite;
-    top: 0;
+    animation: fall 5s linear infinite;
 }
 
 /* Animation de chute */
 @keyframes fall {
-
     0% {
         transform: translateY(-40px) rotate(0deg);
     }
-
     50% {
         transform: translateY(50vh) translateX(40px) rotate(180deg);
     }
-
     100% {
         transform: translateY(110vh) translateX(-40px) rotate(360deg);
     }
