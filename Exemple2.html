@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloom & Co. - Fleurs</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fffaf9;
+            color: #39302f;
+        }
+
+        /* En-tête */
+        header {
+            background-color: white;
+            padding: 20px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #f1e5e3;
+        }
+
+        header h2 {
+            color: #a65f75;
+            margin: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #39302f;
+            margin: 0 10px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #bd7188;
+        }
+
+        /* Grande bannière */
+        .hero {
+            margin: 25px 5%;
+            padding: 45px;
+            background-color: #f8e8e9;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+            border-radius: 12px;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .hero-text p {
+            color: #a65f75;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            margin: 15px 0;
+        }
+
+        .hero h1 span {
+            color: #b86d83;
+        }
+
+        .hero img {
+            width: 55%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #587052;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        /* Titres des sections */
+        section {
+            margin: 35px 5%;
+        }
+
+        .titre {
+            font-size: 23px;
+            margin-bottom: 20px;
+        }
+
+        /* Catégories */
+        .categories {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 15px;
+        }
+
+        .categorie {
+            background-color: white;
+            text-align: center;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px #eadcda;
+        }
+
+        .categorie img {
+            width: 100%;
+            height: 130px;
+            object-fit: cover;
+        }
+
+        .categorie p {
+            font-size: 14px;
+            padding: 0 4px;
+        }
+
+        /* Produits */
+        .produits {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .produit {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px #eadcda;
+            padding-bottom: 15px;
+        }
+
+        .produit img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .produit h3,
+        .produit p {
+            margin: 10px;
+        }
+
+        .prix {
+            color: #a65f75;
+            font-weight: bold;
+        }
+
+        /* Pied de page */
+        footer {
+            background-color: #f4e5e6;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        /* Adaptation aux petits écrans */
+        @media (max-width: 800px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+                line-height: 2;
+            }
+
+            .hero {
+                flex-direction: column;
+                padding: 25px;
+            }
+
+            .hero h1 {
+                font-size: 29px;
+            }
+
+            .hero img {
+                width: 100%;
+                height: 230px;
+            }
+
+            .categories {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .produits {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- En-tête -->
+    <header>
+        <h2>🌷 Bloom & Co.</h2>
+
+        <nav>
+            <a href="#accueil">HOME</a>
+            <a href="#boutique">SHOP</a>
+            <a href="#occasions">OCCASIONS</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
+    </header>
+
+    <!-- Page d'accueil -->
+    <main id="accueil">
+
+        <div class="hero">
+            <div class="hero-text">
+                <p>DES FLEURS FRAÎCHES, AVEC AMOUR</p>
+
+                <h1>
+                    Beautiful Flowers<br>
+                    for <span>Every Occasion</span>
+                </h1>
+
+                <p>
+                    Découvrez nos bouquets de fleurs fraîches,
+                    préparés avec soin pour vos moments spéciaux.
+                </p>
+
+                <a href="#boutique" class="btn">SHOP FLOWERS</a>
+            </div>
+
+            <img
+                src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=80"
+                alt="Bouquet de fleurs roses"
+            >
+        </div>
+
+        <!-- Catégories -->
+        <section id="occasions">
+            <h2 class="titre">SHOP BY OCCASION</h2>
+
+            <div class="categories">
+
+                <div class="categorie">
+                    <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=400&q=80" alt="Fleurs roses">
+                    <p>Birthday</p>
+                </div>
+
+                <div class="categorie">
+                    <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=400&q=80" alt="Roses rouges">
+                    <p>Anniversary</p>
+                </div>
+
+                <div class="categorie">
+                    <img src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=400&q=80" alt="Bouquet de fleurs">
+                    <p>Congratulations</p>
+                </div>
+
+                <div class="categorie">
+                    <img src="https://images.unsplash.com/photo-1494625927555-6ec4433b1571?auto=format&fit=crop&w=400&q=80" alt="Fleurs délicates">
+                    <p>New Baby</p>
+                </div>
+
+                <div class="categorie">
+                    <img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=400&q=80" alt="Bouquet coloré">
+                    <p>Get Well Soon</p>
+                </div>
+
+                <div class="categorie">
+                    <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=400&q=80" alt="Fleurs pour offrir">
+                    <p>Love & Romance</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Meilleures ventes -->
+        <section id="boutique">
+            <h2 class="titre">BEST SELLERS</h2>
+
+            <div class="produits">
+
+                <div class="produit">
+                    <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=500&q=80" alt="Bouquet rose">
+                    <h3>Blush Pink Bouquet</h3>
+                    <p class="prix">199 DH</p>
+                    <p>★★★★★</p>
+                </div>
+
+                <div class="produit">
+                    <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=500&q=80" alt="Roses rouges">
+                    <h3>Red Rose Bouquet</h3>
+                    <p class="prix">249 DH</p>
+                    <p>★★★★★</p>
+                </div>
+
+                <div class="produit">
+                    <img src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=500&q=80" alt="Bouquet blanc">
+                    <h3>White Lily Bouquet</h3>
+                    <p class="prix">189 DH</p>
+                    <p>★★★★★</p>
+                </div>
+
+                <div class="produit">
+                    <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=500&q=80" alt="Bouquet coloré">
+                    <h3>Sunshine Bouquet</h3>
+                    <p class="prix">169 DH</p>
+                    <p>★★★★★</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer id="contact">
+        <h3>Bloom & Co. 🌷</h3>
+        <p>Des fleurs pour chaque moment spécial.</p>
+        <p>Contact : contact@bloomco.com</p>
+        <p>© 2026 Bloom & Co. - Tous droits réservés</p>
+    </footer>
+
+</body>
+</html>
