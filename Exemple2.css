@@ -1,0 +1,126 @@
+/* HERO SLIDER */
+.hero-slider {
+    width: 100%;
+    height: 100vh;
+    min-height: 600px;
+    position: relative;
+    overflow: hidden;
+    background: #fff5f5;
+}
+
+/* Conteneur des slides */
+.hero-track {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s ease-in-out;
+}
+
+/* Chaque slide */
+.hero-slide {
+    min-width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px 8%;
+    box-sizing: border-box;
+    background: linear-gradient(120deg, #fff5f5, #fce4e8);
+}
+
+/* Partie texte */
+.hero-content {
+    width: 45%;
+    animation: fadeIn 1s ease;
+}
+
+.hero-content h1 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    color: #34302f;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-content h1 span {
+    color: #c36b86;
+}
+
+.hero-content p {
+    font-size: 17px;
+    color: #6d6262;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-content a {
+    display: inline-block;
+    padding: 13px 28px;
+    background-color: #536344;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.hero-content a:hover {
+    background-color: #c36b86;
+}
+
+/* Partie image */
+.hero-image {
+    width: 48%;
+    height: 80%;
+    object-fit: contain;
+    transition: transform 0.7s ease;
+}
+
+.hero-slide:hover .hero-image {
+    transform: scale(1.04);
+}
+
+/* Animation du texte */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive téléphone */
+@media (max-width: 768px) {
+
+    .hero-slider {
+        height: 100vh;
+        min-height: 650px;
+    }
+
+    .hero-slide {
+        flex-direction: column;
+        justify-content: center;
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .hero-image {
+        width: 90%;
+        height: 45%;
+    }
+}
