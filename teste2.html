@@ -4,10 +4,53 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Fleur d'Âme - Accueil</title>
+  
   <link rel="stylesheet" href="teste2.css">
+  
 </head>
 <body>
+<header class="navbar">
+       
+        <div class="logo">
+        
+               <img src="logo2.png" alt="Fleurs d'Âme Logo">
+        </div>
+     
+        <nav class="nav-links">
+            <ul>
+                <li><a href="#home" class="active">HOME</a></li>
+                <li><a href="#occasions">OCCASIONS</a></li>
+                <li><a href="#plants">PLANTS</a></li>
+                <li><a href="#offers">OFFERS</a></li>
+                <li><a href="#flower-types">FLOWER TYPES</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </nav>
 
+        <!-- Les 3 lignes bohdhom f l-ymin -->
+        <div class="burger-container">
+            <input type="checkbox" id="burger-toggle">
+            <label for="burger-toggle" class="burger-icon">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+
+            <!-- Had l-menu khtafi hta t-cliqui 3la les 3 lignes -->
+            <div class="dropdown-content">
+                <a href="#cart" class="dropdown-item">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span>PANIER (0)</span>
+                </a>
+                <a href="#login" class="dropdown-item">
+                    <i class="fa-solid fa-user"></i>
+                    <span>LOGIN</span>
+                </a>
+                <a href="#about" class="dropdown-item">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <span>À PROPOS</span>
+                </a>
+            </div>
+        </div>
+    </header>
   <section class="hero">
     <div class="hero-slider-container" id="heroSlider">
       

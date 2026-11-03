@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.contact-section {
+    width: 100%;
+    padding: 50px 5%;
+    background-color: #ffffff;
+}
+
+/* --- PARTIE 1: LES INFOS HORIZONTALEMENT --- */
+.contact-info-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.info-card {
+    flex: 1;
+    text-align: center;
+}
+
+.icon-box {
+    margin-bottom: 15px;
+}
+
+.icon-box i {
+    font-size: 40px;
+    color: #fad7f2; /* L-lon l-azraq d l-icones */
+}
+
+.info-card h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #111111;
+    margin-bottom: 10px;
+}
+
+.info-card p {
+    font-size: 13px;
+    color: #777777;
+    line-height: 1.6;
+}
+
+/* --- LIGNE DE SÉPARATION --- */
+.contact-divider {
+    border: none;
+    height: 1px;
+    background-color: #e5e5e5;
+    margin: 50px auto;
+    max-width: 1200px;
+}
+
+/* --- PARTIE 2: FORMULAIRE AU CENTRE --- */
+.contact-form-wrapper {
+    max-width: 600px; /* Kebrna chwiya l-3ord bash yban m3awad */
+    margin: 0 auto;    /* HAD L-LINE HUWA LI C-YJIBU F L-CENTRE */
+    text-align: center;
+}
+
+.contact-form-wrapper h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #111111;
+    margin-bottom: 30px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left; /* L-labels w l-inputs ykounou m9adin mn l-fowq */
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #444444;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    outline: none;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #0088cc; /* Kaywli azraq mni kat-cliqui 3lih */
+}
+
+.send-btn {
+    background-color: #fad7ef;
+    color: #ffffff;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.3s;
+    width: fit-content;
+    margin: 10px auto 0 auto; /* K-yjib l-button f l-centre ta huwwa */
+    display: block;
+}
+
+.send-btn:hover {
+    background-color: #0088cc;
+}
