@@ -1,4 +1,4 @@
-body{
+.body{
     margin:0;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     background-color:#FFFDFC ;
@@ -252,7 +252,7 @@ body{
     justify-content: space-between;
     flex-wrap: wrap;
     gap: 30px;
-    color: #4C7152;
+    color:#5a4e4e;
 }
 
 .footer-info {
@@ -280,12 +280,14 @@ body{
 }
 
 .footer-links a {
-    color: #4C7152;
+    color:#3D3333;
     text-decoration: none;
 }
 
 .footer-links a:hover {
-    color: #B76E79;
+    color:#36543b;
+    text-decoration:underline;
+    font-weight: bold;
 }
 
 .copyright {
