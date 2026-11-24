@@ -1,13 +1,13 @@
-.body{
+* {
+    box-sizing: border-box;
+}
+body{
     margin:0;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     background-color:#FFFDFC ;
     max-width: 100%;
     overflow-x: hidden
     padding: 0;
-}
-* {
-    box-sizing: border-box;
 }
 .header{
     background-color:white;
