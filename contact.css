@@ -4,14 +4,17 @@
     box-sizing: border-box;
     font-family: Arial, Helvetica, sans-serif;
 }
+body{
+    background-color: #FFF9F7;;
+}
 
 .contact-section {
     width: 100%;
     padding: 50px 5%;
-    background-color: #ffffff;
+    background-color:#F8EDEA;
 }
 
-/* --- PARTIE 1: LES INFOS HORIZONTALEMENT --- */
+
 .contact-info-container {
     display: flex;
     justify-content: space-between;
@@ -24,6 +27,7 @@
 .info-card {
     flex: 1;
     text-align: center;
+    padding: 15px;
 }
 
 .icon-box {
@@ -32,42 +36,47 @@
 
 .icon-box i {
     font-size: 40px;
-    color: #fad7f2; /* L-lon l-azraq d l-icones */
+    transition: transform 0.25s ease, color 0.25s ease;
+    color:#B76E79; 
 }
 
 .info-card h3 {
     font-size: 18px;
     font-weight: 700;
-    color: #111111;
+    color:#36543b;
     margin-bottom: 10px;
 }
 
 .info-card p {
     font-size: 13px;
-    color: #777777;
+    color:#5a4e4e;
     line-height: 1.6;
 }
 
-/* --- LIGNE DE SÉPARATION --- */
+
 .contact-divider {
     border: none;
     height: 1px;
-    background-color: #e5e5e5;
+    background-color:#EADAD6;
     margin: 50px auto;
     max-width: 1200px;
 }
 
-/* --- PARTIE 2: FORMULAIRE AU CENTRE --- */
 .contact-form-wrapper {
-    max-width: 600px; /* Kebrna chwiya l-3ord bash yban m3awad */
-    margin: 0 auto;    /* HAD L-LINE HUWA LI C-YJIBU F L-CENTRE */
+    max-width: 600px; 
+    margin: 0 auto;    
     text-align: center;
+    padding: 35px 30px;
+    background-color:#FFF9F7;
+    border: 3px solid #EADAD6;
+    border-radius: 20px;
 }
 
 .contact-form-wrapper h2 {
-    font-size: 24px;
-    font-weight: 700;
-    color: #111111;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 28px;
+    font-weight: 600;
+    color:#5a4e4e;
     margin-bottom: 30px;
 }
 
@@ -75,7 +84,7 @@
     display: flex;
     flex-direction: column;
     gap: 20px;
-    text-align: left; /* L-labels w l-inputs ykounou m9adin mn l-fowq */
+    text-align: left; 
 }
 
 .input-group {
@@ -87,40 +96,44 @@
 .input-group label {
     font-size: 13px;
     font-weight: 600;
-    color: #444444;
+    color:#5a4e4e;
 }
 
 .contact-form input,
 .contact-form textarea {
     width: 100%;
     padding: 12px 15px;
-    border: 1px solid #cccccc;
+    border: 1px solid #E2CECA;
     border-radius: 4px;
     outline: none;
     font-size: 14px;
-    transition: border-color 0.3s;
+    color:#36543b;
+   transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .contact-form input:focus,
 .contact-form textarea:focus {
-    border-color: #0088cc; /* Kaywli azraq mni kat-cliqui 3lih */
+   border-color: #B76E79;
+    box-shadow: 0 0 0 3px rgba(183, 110, 121, 0.14);
 }
 
 .send-btn {
-    background-color: #fad7ef;
-    color: #ffffff;
-    padding: 14px 30px;
+    background-color: #36543b;
+    color: #F8EDEA;
+    padding: 14px 32px;
     border: none;
-    border-radius: 4px;
+    border-radius: 50px;
     font-weight: 700;
     font-size: 13px;
+    letter-spacing: 0.6px;
     cursor: pointer;
-    transition: background 0.3s;
+    transition: background-color 0.25s ease, transform 0.2s ease;
     width: fit-content;
-    margin: 10px auto 0 auto; /* K-yjib l-button f l-centre ta huwwa */
+    margin: 10px auto 0 auto;
     display: block;
 }
 
 .send-btn:hover {
-    background-color: #0088cc;
+     background-color:#B76E79 ;
+    transform: translateY(-2px);
 }
