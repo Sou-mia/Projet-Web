@@ -63,7 +63,7 @@ body{
 .barre {
     flex-direction: column;
     position: absolute;
-   display: none;
+    display: none;
     top: 100%;
     right: 25px;
     width: 190px;
@@ -302,3 +302,124 @@ body{
     font-size: 14px;
 }
 
+.card1, .card2 {
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.card1:hover, .card2:hover {
+    transform: translateY(-5px);
+}
+
+.fleur1 {
+    cursor: pointer;
+    transition: transform 0.4s ease;
+}
+
+.card1:hover .fleur1,
+.card2:hover .fleur1 {
+    transform: scale(1.04);
+}
+
+/*page detail*/
+body {
+    margin: 0;
+    font-family: Verdana, sans-serif;
+    background-color: #FFFDFC;
+    color: #3D3333;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #F8EDEA;
+}
+
+header a {
+   color:#36543b;
+   text-decoration: none;
+   font-size: 20px;
+   font-family: 'Great Vibes', cursive;
+   padding:5px 12px;
+   border-radius: 100px;
+
+}
+header a:hover{
+   background-color:#B76E79 ;
+    color:#F8EDEA;
+}
+main {
+    padding: 50px;
+}
+
+.fiche {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.fiche img {
+    width: 45%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.description {
+    flex: 1;
+}
+
+.description h1 {
+    color: #B76E79;
+    font-size: 35px;
+}
+
+.description p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.description h2 {
+    color: #B76E79;
+}
+
+.description button {
+    background-color: #36543b;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.description button:hover {
+    background-color: #B76E79;
+}
+
+@media screen and (max-width: 700px) {
+
+    .fiche {
+        flex-direction: column;
+    }
+
+    .fiche img {
+        width: 100%;
+        height: 300px;
+    }
+
+    header {
+        padding: 15px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+}

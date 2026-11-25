@@ -6,6 +6,7 @@
         <link rel="stylesheet" href="teste1.css"/>
         <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
     </head>
     <body>
         <!--hna drt l header nta3 la page li fih logo o les infos general-->
@@ -15,25 +16,20 @@
                 <h2 class="logoname">|  𝓕𝓵𝓮𝓾𝓻 𝓭’Â𝓶𝓮</h2>
                 </div>
                 <div class="links">
-                    <a href="#">Home</a>
+                    <a href="#home">Home</a>
                     <a href="#bouquets">Shop</a>
-                    <a href="#">Bouquets</a>
-                    <a href="#">Occasions</a>
-                    <a href="#">Plants</a>
+                    <a href="#bouquets">Bouquets</a>
+                    <a href="occasions.html">Occasions</a>
                     <button class="btn">☰</button>
                     </div>
                     <div class="barre">
                         <div class="menu">
                             <img src="Images/sign_in-removebg.png">
-                            <a href="#">Sign in</a>
+                            <a href="singin.html">Sign in</a>
                     </div>
-
-
-
-                    
                     <div class="menu">
                          <img src="Images/panier-removebg.png">
-                         <a href="#">Panier</a>
+                         <a href="panier.html">Panier</a>
                     </div>
 
                     <div class="menu">
@@ -42,7 +38,7 @@
                     </div>
                    <div class="menu">
                      <img src="Images/about_us-removebg.png">
-                     <a href="#">About us</a>
+                     <a href="#about">About us</a>
                    </div>
 
                    <div class="menu">
@@ -77,39 +73,44 @@
                         <h1 class="title">Nos bouquets coup de cœur</h1>
                         <button class="botton">View all</button>
                     </div>
-                    <div class="cards">
-                        <div class="card1">
+                    <div class="cards" id="home">
+                        <div class="card1"  data-id="coeur">
+                            <a href="produit-detail.html">
                             <img class="fleur1" src="Images/3fleur.jpeg">
+                            </a>
                             <div class="info">
                                 <div class="name">
-                                    <a class="lien" href="#">Cœur de Ruban</a>
+                                    <a class="lien" href="produit-detail.html">Cœur de Ruban</a>
                                     <h3>300Dh</h3>
                                 </div>
                             </div>
                         </div>
-                        <div class="card1">
-                            <img class="fleur1" src="Images/4fleur.jpeg">
+                        <div class="card1" data-id="aube-pastel">
+                              <a href="produit-detail.html">
+                            <img class="fleur1" src="Images/4fleur.jpeg"></a>
                             <div class="info">
                                 <div class="name">
-                                    <a class="lien" href="#">Aube Pastel</a>
+                                    <a class="lien" href="produit-detail.html">Aube Pastel</a>
                                     <h3>150Dh</h3>
                                 </div>
                             </div>
                         </div>
-                        <div class="card1">
-                            <img class="fleur1" src="Images/7fleur.jpeg">
+                        <div class="card1" data-id="jardin">
+                            <a href="produit-detail.html">
+                            <img class="fleur1" src="Images/7fleur.jpeg"></a>
                             <div class="info">
                                 <div class="name">
-                                    <a class="lien" href="#">Jardin Enchanteur</a>
+                                    <a class="lien" href="produit-detail.html">Jardin Enchanteur</a>
                                     <h3>200Dh</h3>
                                 </div>
                             </div> 
                     </div>
-                    <div class="card1">
-                            <img class="fleur1" src="Images/2fleur.jpeg">
+                    <div class="card1" data-id="coffret">
+                        <a href="produit-detail.html">
+                            <img class="fleur1" src="Images/2fleur.jpeg"></a>
                             <div class="info">
                                 <div class="name">
-                                    <a class="lien" href="#">Coffret Tendresse</a>
+                                    <a class="lien" href="produit-detail.html">Coffret Tendresse</a>
                                     <h3>300Dh</h3>
                                 </div>
                             </div>
@@ -118,47 +119,50 @@
 
                         <!--ligne2-->
                          <div class="cards">
-                        <div class="card2">
-                            <img class="fleur1" src="Images/15fleur.jpeg">
+                        <div class="card2" data-id="soleil">
+                            <a href="produit-detail.html">
+                            <img class="fleur1" src="Images/15fleur.jpeg"></a>
                             <div class="info">
                                 <div class="name">
-                                    <a class="lien" href="#">Soleil Doré</a>
+                                    <a class="lien" href="produit-detail.html">Soleil Doré</a>
                                     <h3>150Dh</h3>
                                 </div>
                             </div>
                         </div>
 
-                        <div class="card2">
-                            <img class="fleur1" src="Images/12fleur.jpeg">
+                        <div class="card2" data-id="rose-poudree">
+                            <a href="produit-detail.html">
+                            <img class="fleur1" src="Images/12fleur.jpeg"></a>
                             <div class="info">
                                 <div class="name">
-                                    <a class="lien" href="#">Rose Poudrée</a>
+                                    <a class="lien" href="produit-detail.html">Rose Poudrée</a>
                                     <h3>200Dh</h3>
                                 </div>
                             </div>
                         </div>
-                        <div class="card2">
-                            <img class="fleur1" src="Images/8fleur.jpeg">
+                        <div class="card2" data-id="harmonie"><a href="produit-detail.html">
+                            <img class="fleur1" src="Images/8fleur.jpeg"></a>
                             <div class="info">
                                 <div class="name">
-                                    <a class="lien" href="#">Harmonie Florale</a>
+                                    <a class="lien" href="produit-detail.html">Harmonie Florale</a>
                                     <h3>250Dh</h3>
                                 </div>
                             </div>
                         </div>
-                        <div class="card2">
-                            <img class="fleur1" src="Images/11fleur.jpeg">
+                        <div class="card2" data-id="aube-fleuri">
+                            <a href="produit-detail.html">
+                            <img class="fleur1" src="Images/11fleur.jpeg"></a>
                             <div class="info">
                                 <div class="name">
-                                    <a class="lien" href="#">Aube fleuri</a>
+                                    <a class="lien" href="produit-detail.html">Aube fleuri</a>
                                     <h3>149Dh</h3>
                                 </div>
                             </div>
                         </div>
 
                         <!--ligne3-->
-                        <div class="card1">
-                            <img class="fleur1" src="Images/13fleur.jpeg">
+                        <div class="card1" data-id="passion"><a href="produit-detail.html">
+                            <img class="fleur1" src="Images/13fleur.jpeg"></a>
                             <div class="info">
                                 <div class="name">
                                     <a class="lien" href="#">Passion Nocturne</a>
@@ -166,8 +170,9 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="card1">
-                            <img class="fleur1" src="Images/14fleur.jpeg">
+                        <div class="card1" data-id="miel">
+                            <a href="produit-detail.html">
+                            <img class="fleur1" src="Images/14fleur.jpeg"></a>
                             <div class="info">
                                 <div class="name">
                                     <a class="lien" href="#">Rayon de Miel</a>
@@ -175,8 +180,9 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="card1">
-                            <img class="fleur1" src="Images/7fleur.jpeg">
+                        <div class="card1" data-id="nuage">
+                            <a href="produit-detail.html">
+                            <img class="fleur1" src="Images/7fleur.jpeg"></a>
                             <div class="info">
                                 <div class="name">
                                     <a class="lien" href="#">Nuage Rose</a>
@@ -184,8 +190,9 @@
                                 </div>
                             </div> 
                     </div>
-                    <div class="card1">
-                            <img class="fleur1" src="Images/5fleur.jpeg">
+                    <div class="card1" data-id="tulipes">
+                        <a href="produit-detail.html">
+                            <img class="fleur1" src="Images/5fleur.jpeg"></a>
                             <div class="info">
                                 <div class="name">
                                     <a class="lien" href="#">Tulipes de Printemps</a>
@@ -196,17 +203,19 @@
                         </div>
                         <!--ligne4-->
                         <div class="cards">
-                        <div class="card1">
-                            <img class="fleur1" src="Images/9fleur.jpeg">
+                        <div class="card1" data-id="zamioculcas">
+                            <a href="produit-detail.html">
+                            <img class="fleur1" src="Images/9fleur.jpeg"></a>
                             <div class="info">
                                 <div class="name">
                                     <a class="lien" href="#">Zamioculcas Élégant</a>
-                                    <h3>1800Dh</h3>
+                                    <h3>180Dh</h3>
                                 </div>
                             </div>
                         </div>
-                        <div class="card1">
-                            <img class="fleur1" src="Images/10fleur.jpeg">
+                        <div class="card1" data-id="cactus">
+                            <a href="produit-detail.html">
+                            <img class="fleur1" src="Images/10fleur.jpeg"></a>
                             <div class="info">
                                 <div class="name">
                                     <a class="lien" href="#">Cactus Fleur Blanc</a>
@@ -214,8 +223,9 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="card1">
-                            <img class="fleur1" src="Images/blache.jpeg">
+                        <div class="card1" data-id="blanc">
+                            <a href="produit-detail.html">
+                            <img class="fleur1" src="Images/blache.jpeg"></a>
                             <div class="info">
                                 <div class="name">
                                     <a class="lien" href="#">Blanc Célester</a>
@@ -223,20 +233,22 @@
                                 </div>
                             </div> 
                     </div>
-                    <div class="card1">
-                            <img class="fleur1" src="Images/19fleur.jpeg">
+                    <div class="card1" data-id="songe">
+                        <a href="produit-detail.html">
+                            <img class="fleur1" src="Images/19fleur.jpeg"></a>
                             <div class="info">
                                 <div class="name">
                                     <a class="lien" href="#">Songe Bleu & Rose</a>
-                                    <h3>2600Dh</h3>
+                                    <h3>260Dh</h3>
                                 </div>
                             </div>
                         </div>
                         </div>
                         <!--ligne5-->
                         <div class="cards">
-                        <div class="card1">
-                            <img class="fleur1" src="Images/Bouquet romantique.png">
+                        <div class="card1" data-id="eclat">
+                            <a href="produit-detail.html">
+                            <img class="fleur1" src="Images/Bouquet romantique.png"></a>
                             <div class="info">
                                 <div class="name">
                                     <a class="lien" href="#">Éclat Poudré</a>
@@ -244,8 +256,9 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="card1">
-                            <img class="fleur1" src="Images/18fleur.jpeg">
+                        <div class="card1" data-id="sansevieria">
+                            <a href="produit-detail.html">
+                            <img class="fleur1" src="Images/18fleur.jpeg"></a>
                             <div class="info">
                                 <div class="name">
                                     <a class="lien" href="#">Sansevieria Moderne</a>
@@ -253,8 +266,9 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="card1">
-                            <img class="fleur1" src="Images/17fleur.jpeg">
+                        <div class="card1" data-id="pachira">
+                            <a href="produit-detail.html">
+                            <img class="fleur1" src="Images/17fleur.jpeg"></a>
                             <div class="info">
                                 <div class="name">
                                     <a class="lien" href="#">Pachira Harmonie</a>
@@ -262,8 +276,9 @@
                                 </div>
                             </div> 
                     </div>
-                    <div class="card1">
-                            <img class="fleur1" src="Images/12fleur.jpeg">
+                    <div class="card1" data-id="velours">
+                        <a href="produit-detail.html">
+                            <img class="fleur1" src="Images/12fleur.jpeg"></a>
                             <div class="info">
                                 <div class="name">
                                     <a class="lien" href="#">Bouquet Velours</a>
@@ -287,25 +302,22 @@
     <div class="footer-links">
         <h3>Navigation</h3>
         <a href="#home">Home</a>
-        <a href="bouquets">Shop</a>
-        <a href="bouquets">Bouquets</a>
-        <a href="#">Plants</a>
+        <a href="#bouquets">Shop</a>
+        <a href="#bouquets">Bouquets</a>
+        <a href="occasions.html">Occasions</a>
     </div>
 
     <div class="footer-links">
         <h3>Informations</h3>
-        <a href="#">About us</a>
-        <a href="contact.html">Contact</a>
-        <a href="#">Livraison</a>
+           <a href="#about">About us</a>
+           <a href="contact.html">Contact</a>
+           <a href="#livraison">Livraison</a>
     </div>
-
-    
-
     <div class="copyright">
         <p>© 2026 Fleur d’Âme.</p>
     </div>
 
 </footer>
-         
+         <script src="produit-detail.js"></script>
     </body>
 </html>
