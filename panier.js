@@ -1,27 +1,18 @@
 
 const contenu = document.getElementById("contenu-panier");
-
 const total = document.getElementById("total");
-
 const boutonVider = document.getElementById("vider-panier");
-
 
 function afficherPanier() {
 
-    let panier = JSON.parse(
-        localStorage.getItem("panier")
-    ) || [];
+    let panier = JSON.parse(localStorage.getItem("panier")) || [];
 
     contenu.innerHTML = "";
-
     let somme = 0;
 
     if (panier.length === 0) {
-
         contenu.innerHTML = "<p>Votre panier est vide.</p>";
-
         total.textContent = "";
-
         return;
     }
 
@@ -32,7 +23,7 @@ function afficherPanier() {
         contenu.innerHTML += `
             <div class="article-panier">
 
-                <img src="${bouquet.image}" width="100">
+                <img src="${bouquet.image}" width="100" alt="${bouquet.nom}">
 
                 <div>
                     <h3>${bouquet.nom}</h3>
@@ -45,44 +36,32 @@ function afficherPanier() {
 
             </div>
         `;
-
     });
 
     total.textContent = "Total : " + somme + " DH";
-
 }
 
-
-/* Supprimer un bouquet */
+/* Supprimer une fleur */
 
 function supprimerBouquet(index) {
 
-    let panier = JSON.parse(
-        localStorage.getItem("panier")
-    ) || [];
+    let panier = JSON.parse(localStorage.getItem("panier")) || [];
 
     panier.splice(index, 1);
 
-    localStorage.setItem(
-        "panier",
-        JSON.stringify(panier)
-    );
+    localStorage.setItem("panier", JSON.stringify(panier));
 
     afficherPanier();
-
 }
 
-
-/* Vider tout le panier */
+/* Vider le panier */
 
 boutonVider.addEventListener("click", function() {
 
     localStorage.removeItem("panier");
 
     afficherPanier();
-
 });
-
 
 /* Afficher le panier au chargement */
 
