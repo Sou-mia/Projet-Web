@@ -1,0 +1,244 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8edea;
+  color: #36543b;
+  min-height: 100vh;
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(229, 182, 191, 0.45) 0%, transparent 35%),
+    radial-gradient(circle at 88% 82%, rgba(183, 110, 121, 0.25) 0%, transparent 40%),
+    #f8edea;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 430px;
+  background-color: #ffffff;
+  border-radius: 28px;
+  padding: 36px 32px;
+  box-shadow: 0 16px 40px rgba(54, 84, 59, 0.1);
+  border: 1px solid rgba(183, 110, 121, 0.2);
+}
+
+.back-link {
+  display: inline-block;
+  font-size: 13px;
+  color: #b76e79;
+  text-decoration: none;
+  margin-bottom: 18px;
+  font-weight: 500;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.back-link:hover {
+  color: #36543b;
+  transform: translateX(-3px);
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.script-tagline {
+  font-family: 'Great Vibes', cursive;
+  font-size: 28px;
+  color: #b76e79;
+  line-height: 1.1;
+}
+
+.auth-title {
+  font-family: 'Great Vibes', cursive;
+  font-size: 46px;
+  font-weight: 400;
+  color: #36543b;
+  line-height: 1.1;
+  margin: 2px 0 8px;
+}
+
+.auth-subtitle {
+  font-size: 13.5px;
+  color: #5c7360;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+label {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #36543b;
+}
+
+.forgot-link {
+  font-size: 12px;
+  color: #b76e79;
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+input[type="email"],
+input[type="password"],
+input[type="text"] {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1.5px solid #e5b6bf;
+  background-color: #fdf8f7;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  color: #36543b;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+input:focus {
+  border-color: #b76e79;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(183, 110, 121, 0.16);
+}
+
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-wrapper input {
+  padding-right: 78px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  background: transparent;
+  border: none;
+  color: #b76e79;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 8px;
+}
+
+.toggle-password:hover {
+  background-color: #f8edea;
+  color: #36543b;
+}
+
+.error-msg {
+  font-size: 12px;
+  color: #b83b4d;
+  min-height: 16px;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #36543b;
+  cursor: pointer;
+}
+
+.checkbox-group input[type="checkbox"] {
+  accent-color: #b76e79;
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+
+.btn-submit {
+  margin-top: 4px;
+  width: 100%;
+  padding: 13px 20px;
+  border: none;
+  border-radius: 100px;
+  background-color: #36543b;
+  color: #f8edea;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.15s ease;
+}
+
+.btn-submit:hover {
+  background-color: #b76e79;
+  color: #ffffff;
+}
+
+.btn-submit:active {
+  transform: scale(0.99);
+}
+
+.form-feedback {
+  text-align: center;
+  font-size: 13px;
+  font-weight: 500;
+  min-height: 20px;
+  border-radius: 12px;
+}
+
+.form-feedback.success {
+  color: #36543b;
+  background-color: #e5f0e7;
+  padding: 10px;
+}
+
+.form-feedback.info {
+  color: #7a424b;
+  background-color: #f8edea;
+  padding: 10px;
+}
+
+.auth-footer {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid #f2e2e5;
+  text-align: center;
+  font-size: 13px;
+  color: #5c7360;
+}
+
+.auth-footer a {
+  color: #b76e79;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}

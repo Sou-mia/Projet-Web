@@ -43,7 +43,7 @@ body{
 .info-card h3 {
     font-size: 18px;
     font-weight: 700;
-    color:#36543b;
+    color:#EAAEB8;
     margin-bottom: 10px;
 }
 
@@ -107,7 +107,7 @@ body{
     border-radius: 4px;
     outline: none;
     font-size: 14px;
-    color:#36543b;
+    color:#EAAEB8;
    transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
@@ -118,7 +118,7 @@ body{
 }
 
 .send-btn {
-    background-color: #36543b;
+    background-color: #EAAEB8;
     color: #F8EDEA;
     padding: 14px 32px;
     border: none;

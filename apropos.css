@@ -20,7 +20,7 @@ html {
     --brown: #5C5654;
     --pink: #F8ECE9;
     --white: #FFFFFF;
-    --green: #315640;
+    --green:#f3d5da;
 }
 
 body {
@@ -28,6 +28,15 @@ body {
     color: var(--brown);
     font-family: 'Poppins', sans-serif;
     overflow-x: hidden;
+}
+.auth-card {
+  width: 100%;
+  max-width: 430px;
+  background-color: #ffffff;
+  border-radius: 28px;
+  padding: 36px 32px;
+  box-shadow: 0 16px 40px rgba(54, 84, 59, 0.1);
+  border: 1px solid rgba(183, 110, 121, 0.2);
 }
 
 h1, h2, h3 {
