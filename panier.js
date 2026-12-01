@@ -52,9 +52,6 @@ function afficherPanier() {
 
 }
 
-
-/* Supprimer un bouquet */
-
 function supprimerBouquet(index) {
 
     let panier = JSON.parse(
@@ -72,18 +69,10 @@ function supprimerBouquet(index) {
 
 }
 
-
-/* Vider tout le panier */
-
 boutonVider.addEventListener("click", function() {
-
     localStorage.removeItem("panier");
-
     afficherPanier();
 
 });
-
-
-/* Afficher le panier au chargement */
 
 afficherPanier();

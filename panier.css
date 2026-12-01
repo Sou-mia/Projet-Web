@@ -8,12 +8,23 @@ body {
 
 header {
     background-color: #F8EDEA;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
     padding: 20px 40px;
 }
 
 header a {
-    color: #36543b;
-    text-decoration: none;
+   text-decoration: none;
+    color:#36543b;
+    font-weight: bold;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+header a:hover {
+    background-color: #B76E79;
 }
 
 main {

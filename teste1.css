@@ -6,7 +6,7 @@ body{
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     background-color:#FFFDFC ;
     max-width: 100%;
-    overflow-x: hidden
+    overflow-x: hidden;
     padding: 0;
 }
 .header{
@@ -423,3 +423,392 @@ main {
     }
 
 }
+
+
+
+/* PAGE OCCASIONS */
+
+.occasion-hero {
+    text-align: center;
+    padding:15px ;
+    background-color: #FFFDFC;
+}
+
+.occasion-hero h1 {
+    color: #B76E79;
+    font-size: 38px;
+    margin: 0 0 8px 0;
+}
+
+.occasion-hero p {
+    font-size: 18px;
+    color: #555;
+    margin: 0;
+}
+
+
+/* TITRE */
+
+.occasion-content {
+    padding:15px 5% 40px;
+    background-color:#F8EDEA;
+}
+
+.occasion-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.occasion-title span {
+    color: #36543b;
+    letter-spacing: 3px;
+}
+
+.occasion-title h2 {
+    color: #B76E79;
+    font-size: 32px;
+}
+
+.occasion-title p {
+    font-size: 18px;
+    color: #555;
+}
+
+
+/* GRID DES CATEGORIES */
+
+.occasion-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+
+/* CARTE CATEGORIE */
+
+.occasion-card {
+   background-color: #FFF9F8;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+    
+}
+
+.occasion-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.occasion-info {
+    padding: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.occasion-info h3 {
+    color: #B76E79;
+    font-size: 27px;
+    margin: 10px 0;
+}
+
+.occasion-info p {
+    color: #444;
+    font-size: 17px;
+    line-height: 1.6;
+    min-height: 80px;
+}
+
+.occasion-info a {
+    display: inline-block;
+    background-color: #36543b;
+    color: white;
+    text-decoration: none;
+    padding: 13px 30px;
+    border-radius: 30px;
+    font-size: 18px;
+    margin-top: 15px;
+    margin-top: auto;
+}
+
+.occasion-info a:hover {
+    background-color: #B76E79;
+}
+
+
+/* PAGE DES BOUQUETS */
+
+.occasion-products-hero {
+    text-align: center;
+    padding: 50px 20px;
+    background-color:#F8EDEA;
+}
+
+.occasion-products-hero h1 {
+    color: #B76E79;
+    font-size: 40px;
+     margin: 0 0 8px 0;
+}
+
+.occasion-products-hero p {
+    color: #555;
+    font-size: 19px;
+     margin: 0;
+     align-items: center;
+}
+
+.occasion-products-content {
+    padding: 30px 5%;
+    background-color: #F8EDEA;
+}
+
+.occasion-products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+
+}
+
+
+/* CARTE BOUQUET */
+
+.occasion-product-card {
+    background-color: #FFF9F8;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+.occasion-product-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.occasion-product-card h3 {
+    color: #333;
+    font-size: 22px;
+    margin: 15px 10px 8px;
+}
+
+.occasion-product-card p {
+    color: #B76E79;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 5px 0 12px;
+}
+
+.occasion-product-card a {
+    text-decoration: none;
+}
+
+.occasion-product-card .discover {
+    display: inline-block;
+    background-color: #36543b;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    margin-top: 10px;
+    font-size: 17px;
+    margin-top: auto;
+    align-self: center;
+}
+
+.occasion-product-card .discover:hover {
+    background-color: #B76E79;
+}
+
+
+/* RETOUR */
+
+.back-occasion {
+    text-align: center;
+    padding: 30px;
+}
+
+.back-occasion a {
+    color: #36543b;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+    .occasion-grid,
+    .occasion-products-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .occasion-grid,
+    .occasion-products-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .occasion-hero h1,
+    .occasion-products-hero h1 {
+        font-size: 30px;
+    }
+
+    .occasion-card img {
+        height: 230px;
+    }
+
+}
+
+
+
+
+/* ===== DETAILS BOUQUET DANS occasions.html ===== */
+
+#detail-page {
+    padding: 40px 5%;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Titre Détails du bouquet */
+#detail-page .occasion-products-hero {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #FFFDFC;
+}
+
+#detail-page .occasion-products-hero h1 {
+    color: #B76E79;
+    font-size: 38px;
+    margin: 0;
+}
+
+/* Image + informations */
+#detail-page .product-detail {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 30px auto;
+    width: 100%;
+}
+
+/* Partie image */
+#detail-page .product-image {
+    width: 50%;
+    max-width: 550px;
+    flex-shrink: 0;
+}
+
+#detail-page .product-image img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+}
+
+/* Partie informations */
+#detail-page .product-info {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+}
+
+#detail-page .product-info span {
+    color: #36543b;
+}
+
+#detail-page .product-info h1 {
+    color: #B76E79;
+    font-size: 35px;
+    margin: 25px 0;
+}
+
+#detail-page .product-info h2 {
+    color: #B76E79;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+#detail-page .product-info p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #5a4e4e;
+}
+
+/* Bouton Ajouter au panier */
+#detail-page .add-cart {
+    background-color: #36543b;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+#detail-page .add-cart:hover {
+    background-color: #B76E79;
+}
+
+/* Retour */
+#detail-page #back-products {
+    color: #36543b;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+#detail-page #back-products:hover {
+    color: #B76E79;
+    text-decoration: underline;
+}
+
+/* Téléphone et tablette */
+@media screen and (max-width: 768px) {
+
+    #detail-page {
+        padding: 20px;
+    }
+
+    #detail-page .occasion-products-hero h1 {
+        font-size: 28px;
+    }
+
+    #detail-page .product-detail {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    #detail-page .product-image {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    #detail-page .product-image img {
+        height: 350px;
+    }
+
+    #detail-page .product-info {
+        width: 100%;
+    }
+
+    #detail-page .product-info h1 {
+        font-size: 28px;
+    }
+}
+
