@@ -18,7 +18,18 @@ html {
     --white: #FFFFFF;
     --green:#f3d5da;
 }
-
+.back-link{
+    text-decoration: none;
+    font-size: 20px;
+    color:#5C5654;
+    border-radius: 50px;
+    height: 40px;
+    padding:6px;
+}
+.back-link:hover{
+    color:#F1E4E1;
+     background-color:#B87580;
+}
 body {
     background-color: var(--white);
     color: var(--brown);
@@ -146,12 +157,12 @@ i {
     display: inline-block;
     padding: 15px 30px;
     background: var(--green);
-    color: var(--white);
     text-decoration: none;
     font-size: 18px;
     letter-spacing: 1px;
     border-radius: 35px;
     transition: 0.4s;
+    color:darkslategray;
 }
 
 .main-button:hover {
@@ -384,20 +395,24 @@ i {
 
 
 .footer {
+    background: var(--green);
+    padding: 50px 9%;
+    width: 100%;
     text-align: center;
-    padding: 45px 20px;
-    background: var(--beige);
+    
+  
 }
 
 .footer p {
     color: #756B68;
-    font-size: 12px;
+    font-size: 22px;
     margin-top: 12px;
 }
 
 .copyright {
-    font-size: 10px !important;
+    font-size: 18px !important;
     margin-top: 25px !important;
+    width: 100% !important;
 }
 
 

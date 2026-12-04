@@ -144,7 +144,7 @@ body{
     width:400px;
 }
 .search button{
-    position: absolute;
+    position:static;
     left:500px;
     height: 50px;
     top:450px;
@@ -320,6 +320,139 @@ body{
 .card2:hover .fleur1 {
     transform: scale(1.04);
 }
+
+
+
+@media screen and (max-width: 1000px) {
+    .landing {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 40px 30px;
+        gap: 30px;
+    }
+
+    .left .txt {
+        width: 100%;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .search button {
+        position: static;
+        margin-top: 10px;
+    }
+
+    .flower {
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+@media screen and (max-width: 768px) {
+    .header {
+        padding: 10px 15px;
+    }
+
+    .logo {
+        width: 50px;
+    }
+
+    .logoname {
+        font-size: 20px;
+    }
+    .links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-left: 0;
+        width: 100%;
+        gap: 8px;
+    }
+    .links a {
+        font-size: 17px;
+        padding: 4px 10px;
+    }
+    .landing {
+        padding: 30px 20px;
+        border-radius: 0 0 30px 30px;
+    }
+
+    .left h1 {
+        font-size: 30px;
+    }
+
+    .left .txt {
+        font-size: 16px;
+        width: 100%;
+    }
+
+    .flower {
+        max-width: 280px;
+    }
+
+    .content {
+        padding: 20px 15px;
+    }
+
+    .article {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 15px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 0;
+    }
+
+    .fleur1 {
+        height: 190px;
+    }
+
+    .info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        padding: 12px;
+    }
+
+    .card1, .card2 {
+        font-size: 16px;
+    }
+
+    .name h3 {
+        font-size: 17px;
+    }
+
+    .footer {
+        flex-direction: column;
+        padding: 30px 20px 15px;
+        gap: 20px;
+    }
+
+    .footer-info {
+        max-width: 100%;
+    }
+@media screen and (max-width: 480px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .fleur1 {
+        height: 240px;
+    }
+}
+
+
+
+
 
 
 body {
