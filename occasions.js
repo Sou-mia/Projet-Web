@@ -102,7 +102,7 @@ document.addEventListener("DOMContentLoaded", function () {
         productsContainer.innerHTML = "";
 
 
-        // Filtrer les bouquets selon la catégorie
+        
 
         const filteredProducts = window.occasionProducts.filter(function (product) {
 
@@ -111,7 +111,7 @@ document.addEventListener("DOMContentLoaded", function () {
         });
 
 
-        // Si aucun bouquet n'est trouvé
+  
 
         if (filteredProducts.length === 0) {
 
@@ -123,7 +123,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
 
 
-        // Afficher les bouquets
+     
 
         filteredProducts.forEach(function (product) {
 
@@ -161,9 +161,6 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    // =========================
-    // AFFICHER LES DETAILS
-    // =========================
 
     function showDetails(product) {
 
@@ -202,9 +199,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    // =========================
-    // CLIQUER SUR UN BOUQUET
-    // =========================
+
 
     productsContainer.addEventListener("click", function (event) {
 
@@ -233,9 +228,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 
-    // =========================
-    // AJOUTER AU PANIER
-    // =========================
+
 
     addCartButton.addEventListener("click", function () {
 
@@ -246,7 +239,7 @@ document.addEventListener("DOMContentLoaded", function () {
         let panier = JSON.parse(localStorage.getItem("panier")) || [];
 
 
-        // Même structure que le panier existant
+       
 
         const item = {
 
@@ -271,9 +264,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 
-    // =========================
-    // RETOUR AUX BOUQUETS
-    // =========================
+
 
     backProducts.addEventListener("click", function (event) {
 
@@ -292,9 +283,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 
-    // =========================
-    // LIRE LE LIEN AU CHARGEMENT
-    // =========================
+
 
     function loadPageFromURL() {
 
@@ -305,7 +294,7 @@ document.addEventListener("DOMContentLoaded", function () {
         const productId = params.get("product");
 
 
-        // Si un bouquet est demandé
+      
 
         if (productId) {
 
@@ -326,7 +315,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
 
 
-        // Si une catégorie est demandée
+
 
         if (category && categories[category]) {
 
@@ -341,9 +330,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    // =========================
-    // BOUTON RETOUR NAVIGATEUR
-    // =========================
+
 
     window.addEventListener("popstate", function () {
 
@@ -352,9 +339,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 
-    // =========================
-    // DEMARRER LA PAGE
-    // =========================
+
 
     loadPageFromURL();
 

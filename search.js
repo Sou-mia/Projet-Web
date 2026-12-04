@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (!searchBtn || !searchModal || !searchInput || !searchResults) return;
 
-  // Récupère tes produits depuis produits.js si disponibles, sinon liste par défaut
+  
   const items =
     Array.isArray(window.produits) && window.produits.length > 0
       ? window.produits

@@ -16,14 +16,14 @@ document.addEventListener("DOMContentLoaded", () => {
   const termsError = document.getElementById("termsError");
   const formFeedback = document.getElementById("formFeedback");
 
-  // Afficher / masquer mot de passe
+
   togglePasswordBtn.addEventListener("click", () => {
     const isPassword = passwordInput.type === "password";
     passwordInput.type = isPassword ? "text" : "password";
     togglePasswordBtn.textContent = isPassword ? "Masquer" : "Afficher";
   });
 
-  // Afficher / masquer confirmation du mot de passe
+
   toggleConfirmPasswordBtn.addEventListener("click", () => {
     const isPassword = confirmPasswordInput.type === "password";
     confirmPasswordInput.type = isPassword ? "text" : "password";
@@ -90,7 +90,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (!isValid) return;
 
-    // Enregistrement local de démonstration (à relier à votre base de données / backend si besoin)
+   
     const users = JSON.parse(localStorage.getItem("registeredUsers") || "[]");
     const alreadyExists = users.some(
       (user) => user.email.toLowerCase() === email.toLowerCase()

@@ -1,8 +1,4 @@
 
-/* ==============================
-   1. PARAMETRES GENERAUX
-============================== */
-
 * {
     margin: 0;
     padding: 0;
@@ -49,10 +45,6 @@ i {
     font-weight: 400;
 }
 
-
-/* ==============================
-   2. NAVIGATION
-============================== */
 
 .header {
     height: 85px;
@@ -103,10 +95,6 @@ i {
     cursor: pointer;
 }
 
-
-/* ==============================
-   3. HERO SECTION
-============================== */
 
 .hero {
     min-height: 620px;
@@ -182,10 +170,6 @@ i {
 }
 
 
-/* ==============================
-   4. SECTIONS GENERALES
-============================== */
-
 .section {
     padding: 110px 9%;
     background: var(--white);
@@ -210,9 +194,6 @@ i {
 }
 
 
-/* ==============================
-   5. NOTRE HISTOIRE
-============================== */
 
 .story {
     display: grid;
@@ -252,9 +233,7 @@ i {
 }
 
 
-/* ==============================
-   6. NOS VALEURS
-============================== */
+
 
 .values {
     background: var(--beige);
@@ -307,12 +286,6 @@ i {
     line-height: 2;
 }
 
-
-
-/* ==============================
-   7. STATISTIQUES
-============================== */
-
 .statistics {
     padding: 100px 9%;
     background: var(--green);
@@ -347,11 +320,6 @@ i {
 }
 
 
-
-/* ==============================
-   8. GALERIE
-============================== */
-
 .gallery-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -381,9 +349,7 @@ i {
 }
 
 
-/* ==============================
-   9. SECTION FINALE
-============================== */
+
 
 .final-section {
     text-align: center;
@@ -415,9 +381,7 @@ i {
 }
 
 
-/* ==============================
-   10. FOOTER
-============================== */
+
 
 .footer {
     text-align: center;
@@ -437,9 +401,7 @@ i {
 }
 
 
-/* ==============================
-   11. ANIMATIONS AU SCROLL
-============================== */
+
 
 .reveal {
     opacity: 0;
@@ -453,9 +415,7 @@ i {
 }
 
 
-/* ==============================
-   12. PETITS PETALS
-============================== */
+
 
 #petals-container {
     position: fixed;
@@ -484,9 +444,7 @@ i {
 }
 
 
-/* ==============================
-   13. RESPONSIVE MOBILE
-============================== */
+
 
 @media (max-width: 768px) {
 
@@ -569,7 +527,6 @@ i {
 }
 
 
-/* Respecter les préférences de mouvement */
 
 @media (prefers-reduced-motion: reduce) {
     *,

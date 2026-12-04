@@ -10,21 +10,21 @@ document.addEventListener("DOMContentLoaded", () => {
   const passwordError = document.getElementById("passwordError");
   const formFeedback = document.getElementById("formFeedback");
 
-  // Pré-remplir l'e-mail si l'utilisateur avait coché "Se souvenir de moi"
+
   const savedEmail = localStorage.getItem("rememberedEmail");
   if (savedEmail) {
     emailInput.value = savedEmail;
     rememberMeCheckbox.checked = true;
   }
 
-  // Afficher / masquer le mot de passe
+
   togglePasswordBtn.addEventListener("click", () => {
     const isPassword = passwordInput.type === "password";
     passwordInput.type = isPassword ? "text" : "password";
     togglePasswordBtn.textContent = isPassword ? "Masquer" : "Afficher";
   });
 
-  // Action "Mot de passe oublié"
+
   forgotPasswordLink.addEventListener("click", (e) => {
     e.preventDefault();
     const emailValue = emailInput.value.trim();
@@ -40,7 +40,7 @@ document.addEventListener("DOMContentLoaded", () => {
     formFeedback.textContent = `Si un compte existe pour ${emailValue}, un lien de réinitialisation a été envoyé.`;
   });
 
-  // Validation et soumission du formulaire
+
   form.addEventListener("submit", (e) => {
     e.preventDefault();
 

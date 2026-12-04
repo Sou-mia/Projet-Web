@@ -110,7 +110,7 @@ body{
 
 
 
-/*Acceuil*/
+
 .landing{
     background-color: #F8EDEA;
     justify-content: space-between;
@@ -247,7 +247,7 @@ body{
 
 
 
-/*footer*/
+
 
 .footer {
     background-color: #FFF9F7;
@@ -321,7 +321,7 @@ body{
     transform: scale(1.04);
 }
 
-/*page detail*/
+
 body {
     margin: 0;
     font-family: Verdana, sans-serif;
@@ -426,7 +426,7 @@ main {
 
 
 
-/* PAGE OCCASIONS */
+
 
 .occasion-hero {
     text-align: center;
@@ -447,7 +447,7 @@ main {
 }
 
 
-/* TITRE */
+
 
 .occasion-content {
     padding:15px 5% 40px;
@@ -475,7 +475,7 @@ main {
 }
 
 
-/* GRID DES CATEGORIES */
+
 
 .occasion-grid {
     display: grid;
@@ -484,7 +484,7 @@ main {
 }
 
 
-/* CARTE CATEGORIE */
+
 
 .occasion-card {
    background-color: #FFF9F8;
@@ -541,7 +541,7 @@ main {
 }
 
 
-/* PAGE DES BOUQUETS */
+
 
 .occasion-products-hero {
     text-align: center;
@@ -575,7 +575,7 @@ main {
 }
 
 
-/* CARTE BOUQUET */
+
 
 .occasion-product-card {
     background-color: #FFF9F8;
@@ -628,7 +628,7 @@ main {
 }
 
 
-/* RETOUR */
+
 
 .back-occasion {
     text-align: center;
@@ -642,7 +642,7 @@ main {
 }
 
 
-/* RESPONSIVE */
+
 
 @media (max-width: 1000px) {
 
@@ -674,7 +674,7 @@ main {
 
 
 
-/* ===== DETAILS BOUQUET DANS occasions.html ===== */
+
 
 #detail-page {
     padding: 40px 5%;
@@ -682,7 +682,7 @@ main {
     box-sizing: border-box;
 }
 
-/* Titre Détails du bouquet */
+
 #detail-page .occasion-products-hero {
     text-align: center;
     padding: 30px 20px;
@@ -695,7 +695,7 @@ main {
     margin: 0;
 }
 
-/* Image + informations */
+
 #detail-page .product-detail {
     display: flex;
     align-items: center;
@@ -706,7 +706,7 @@ main {
     width: 100%;
 }
 
-/* Partie image */
+
 #detail-page .product-image {
     width: 50%;
     max-width: 550px;
@@ -721,7 +721,7 @@ main {
     display: block;
 }
 
-/* Partie informations */
+
 #detail-page .product-info {
     flex: 1;
     min-width: 0;
@@ -750,7 +750,7 @@ main {
     color: #5a4e4e;
 }
 
-/* Bouton Ajouter au panier */
+
 #detail-page .add-cart {
     background-color: #36543b;
     color: white;
@@ -765,7 +765,7 @@ main {
     background-color: #B76E79;
 }
 
-/* Retour */
+
 #detail-page #back-products {
     color: #36543b;
     text-decoration: none;
@@ -778,7 +778,7 @@ main {
     text-decoration: underline;
 }
 
-/* Téléphone et tablette */
+
 @media screen and (max-width: 768px) {
 
     #detail-page {

@@ -41,7 +41,7 @@ function afficherPanier() {
     total.textContent = "Total : " + somme + " DH";
 }
 
-/* Supprimer une fleur */
+
 
 function supprimerBouquet(index) {
 
@@ -54,13 +54,13 @@ function supprimerBouquet(index) {
     afficherPanier();
 }
 
-/* Vider le panier */
+
 
 boutonVider.addEventListener("click", function() {
     localStorage.removeItem("panier");
     afficherPanier();
 });
 
-/* Afficher le panier au chargement */
+
 
 afficherPanier();

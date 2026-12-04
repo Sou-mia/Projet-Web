@@ -1,4 +1,4 @@
-/*1. ANIMATION DES PETALS*/
+
 
 const petalsContainer = document.getElementById("petals-container");
 
@@ -8,37 +8,35 @@ function createPetal() {
 
     petal.classList.add("petal");
 
-    // Symbole du pétale
+    
     petal.innerHTML = "✿";
 
-    // Position horizontale aléatoire
+   
     petal.style.left = Math.random() * 100 + "vw";
 
-    // Taille aléatoire
+  
     petal.style.fontSize = (10 + Math.random() * 15) + "px";
 
-    // Durée de chute aléatoire
+    
     const duration = 6 + Math.random() * 7;
 
     petal.style.animationDuration = duration + "s";
 
     petalsContainer.appendChild(petal);
 
-    // Supprimer le pétale après son animation
+   
     setTimeout(function () {
         petal.remove();
     }, duration * 1000);
 }
 
-// Créer un pétale toutes les 500 millisecondes
+
 if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     setInterval(createPetal, 500);
 }
 
 
-/* ==============================
-   2. APPARITION AU DEFILEMENT
-============================== */
+
 
 const revealElements = document.querySelectorAll(".reveal");
 
@@ -59,16 +57,14 @@ const revealObserver = new IntersectionObserver(function(entries) {
     threshold: 0.15
 });
 
-// Observer chaque élément
+
 revealElements.forEach(function(element) {
     revealObserver.observe(element);
 });
 
 
 
-/* ==============================
-   3. COMPTEURS ANIMES
-============================== */
+
 
 const counters = document.querySelectorAll(".counter");
 
@@ -110,16 +106,14 @@ const counterObserver = new IntersectionObserver(function(entries) {
     threshold: 0.5
 });
 
-// Observer chaque compteur
+
 counters.forEach(function(counter) {
     counterObserver.observe(counter);
 });
 
 
 
-/* ==============================
-   4. MENU HAMBURGER
-============================== */
+
 
 const menuToggle = document.getElementById("menu-toggle");
 
@@ -135,7 +129,7 @@ menuToggle.addEventListener("click", function() {
 
 });
 
-// Fermer le menu après avoir choisi une page
+
 navbar.querySelectorAll("a").forEach(function(link) {
 
     link.addEventListener("click", function() {
@@ -149,9 +143,6 @@ navbar.querySelectorAll("a").forEach(function(link) {
 });
 
 
-/* ==============================
-   5. ANNEE AUTOMATIQUE
-============================== */
 
 document.getElementById("year").textContent =
     new Date().getFullYear();
