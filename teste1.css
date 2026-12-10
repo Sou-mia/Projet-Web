@@ -107,10 +107,6 @@ body{
     object-fit: contain;
     display: block;
 }
-
-
-
-
 .landing{
     background-color: #F8EDEA;
     justify-content: space-between;
@@ -243,12 +239,6 @@ body{
     background-color: #FFF9F7;
     min-width: 0;
 }
-
-
-
-
-
-
 .footer {
     background-color: #FFF9F7;
     padding: 40px 50px 15px;
@@ -320,8 +310,6 @@ body{
 .card2:hover .fleur1 {
     transform: scale(1.04);
 }
-
-
 
 @media screen and (max-width: 1000px) {
     .landing {
@@ -553,10 +541,6 @@ main {
 
 }
 
-
-
-
-
 .occasion-hero {
     text-align: center;
     padding:15px ;
@@ -574,10 +558,6 @@ main {
     color: #555;
     margin: 0;
 }
-
-
-
-
 .occasion-content {
     padding:15px 5% 40px;
     background-color:#F8EDEA;
@@ -603,18 +583,11 @@ main {
     color: #555;
 }
 
-
-
-
 .occasion-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 30px;
 }
-
-
-
-
 .occasion-card {
    background-color: #FFF9F8;
     border-radius: 15px;
@@ -668,10 +641,6 @@ main {
 .occasion-info a:hover {
     background-color: #B76E79;
 }
-
-
-
-
 .occasion-products-hero {
     text-align: center;
     padding: 50px 20px;
@@ -702,10 +671,6 @@ main {
     gap: 30px;
 
 }
-
-
-
-
 .occasion-product-card {
     background-color: #FFF9F8;
     border-radius: 15px;

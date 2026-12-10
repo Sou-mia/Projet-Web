@@ -101,17 +101,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
         productsContainer.innerHTML = "";
 
-
-        
-
         const filteredProducts = window.occasionProducts.filter(function (product) {
 
             return product.category === category;
 
         });
-
-
-  
 
         if (filteredProducts.length === 0) {
 
@@ -121,10 +115,6 @@ document.addEventListener("DOMContentLoaded", function () {
             return;
 
         }
-
-
-     
-
         filteredProducts.forEach(function (product) {
 
             const card = document.createElement("div");
